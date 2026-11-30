@@ -201,3 +201,8 @@ classDiagram
 * **Vivas, Achiles A.** – Lead Proposal Writer, Authentication & Repository Setup (led the project proposal documentation, developed the login authentication system, initialized the GitHub repository, and created the UML class diagram)
 
 *(Note: All members collaborated on the project proposal.)*
+
+---
+
+## AI Assistance Disclaimer
+AI tools such as Google Gemini were utilized as a supplementary resource during the development of this project for code review, debugging assistance, documentation formatting, and UML diagram generation. All core system design, implementation, and final outputs were reviewed, tested, and verified by **Group 1 – Three Musketeers (IT 2107)**.
